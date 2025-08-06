@@ -1,0 +1,5 @@
+<app-card>
+  <h2 class="text-xl font-semibold">{{ user.name }}</h2>
+  <p>{{ user.email }}</p>
+  <app-button label="Editar" (click)="edit.emit()" color="secondary" />
+</app-card>
